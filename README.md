@@ -35,6 +35,7 @@
 7. [Referencia de Endpoints API](#-referencia-de-endpoints-api)
 8. [Auditoría, Cumplimiento Sanitario y Seguridad](#-auditoría-cumplimiento-sanitario-y-seguridad)
 9. [Skill de Arquitectura (Archify)](#-skill-de-arquitectura-archify)
+10. [Datos de la investigación](#-datos-de-la-investigación)
 
 ---
 
@@ -312,6 +313,7 @@ sysfarm/
 ├── .agents/                        # Customizaciones y Skills de Antigravity
 │   └── skills/
 │       └── archify/                # Skill Archify para diagramas de arquitectura
+├── datos/                          # Datos de la farmacia usados en la tesis (CC BY 4.0)
 ├── backend/                        # API REST en Node.js, Express y TypeScript
 │   ├── prisma/
 │   │   ├── schema.prisma           # Esquema relacional y modelos de base de datos
@@ -511,6 +513,12 @@ node .agents/skills/archify/bin/archify.mjs finalize dataflow docs/architecture/
 # Compilar y validar el diagrama de secuencia de IA
 node .agents/skills/archify/bin/archify.mjs finalize sequence docs/architecture/04-sequence-asistente-ia.candidate.json docs/architecture/04-sequence-asistente-ia.html --quality showcase --json
 ```
+
+---
+
+## 📊 Datos de la investigación
+
+La carpeta [`datos/`](./datos/README.md) contiene el catálogo, los lotes y los movimientos de la farmacia interna de la Clínica San Clemente del respaldo del 4 de diciembre de 2026, usados en la tesis y en el artículo sobre el pronóstico del consumo. Se publican con autorización escrita de la clínica y licencia CC BY 4.0, sin datos personales de pacientes ni de trabajadores. Su README describe cada columna, las huellas SHA-256 y cómo reproducir los resultados con los scripts de [`ml/`](./ml/README.md).
 
 ---
 

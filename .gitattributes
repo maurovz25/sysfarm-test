@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# Datos publicados: se guardan byte a byte para que coincidan las huellas SHA-256 de datos/README.md
+datos/**/*.csv -text
